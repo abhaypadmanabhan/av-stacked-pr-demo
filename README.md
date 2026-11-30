@@ -16,7 +16,7 @@ Each PR targets the branch below it, so each diff is small and reviewable on its
 ## Try it
 
 ```sh
-python3 -m unittest -q                 # 13 tests
+python3 -m unittest -q                 # 14 tests
 python3 -m changelog check             # validate CHANGELOG.md
 python3 -m changelog notes 1.1.0       # markdown release notes for one version
 ```

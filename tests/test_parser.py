@@ -29,6 +29,10 @@ class ParserTest(unittest.TestCase):
         self.assertEqual(releases[0].sections, {"Changes": ["Something new"]})
         self.assertEqual(releases[1].sections, {"Added": ["Badge"], "Fixed": ["Retry"]})
 
+    def test_star_bullets(self):
+        releases = parse("## [1.0.0] - 2026-11-01\n* one\n- two\n")
+        self.assertEqual(releases[0].sections, {"Changes": ["one", "two"]})
+
     def test_empty_input(self):
         self.assertEqual(parse(""), [])
 

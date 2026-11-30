@@ -6,7 +6,7 @@ from dataclasses import dataclass, field
 
 _RELEASE = re.compile(r"^## \[(?P<version>[^\]]+)\](?: - (?P<date>\d{4}-\d{2}-\d{2}))?\s*$")
 _SECTION = re.compile(r"^### (?P<name>.+?)\s*$")
-_ITEM = re.compile(r"^- (?P<text>.+?)\s*$")
+_ITEM = re.compile(r"^[-*] (?P<text>.+?)\s*$")
 
 
 @dataclass
